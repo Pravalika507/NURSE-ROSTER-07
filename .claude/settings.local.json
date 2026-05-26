@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://cdn.jsdelivr.net/npm/@vladmandic/face-api/model/tiny_face_detector_model-shard1\")",
+      "Bash(curl -s -X POST \"http://localhost:8000/auth/register-wic\" -H \"Content-Type: application/json\" -d '{\"first_name\":\"Pravalika\",\"last_name\":\"bhuvanagiri\",\"email\":\"bhuvanagiripravalika@gmail.com\",\"password\":\"Test123!\",\"phone\":\"9100865290\"}')"
+    ]
+  }
+}
